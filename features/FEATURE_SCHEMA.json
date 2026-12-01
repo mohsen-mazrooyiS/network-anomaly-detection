@@ -8,6 +8,8 @@
     "is_weekend",
     "month",
     "day_of_month",
+    "src_ip_freq",
+    "dst_ip_freq",
     "port_freq",
     "bytes_clean_mean_5min",
     "bytes_clean_std_5min",
@@ -27,9 +29,11 @@
     "bytes_clean_max_24H",
     "bytes_clean_count_24H",
     "bytes_clean_median_24H",
+    "time_since_last_conn",
+    "conn_count_cum",
     "unique_ports_cum",
     "unique_dst_cum",
-    "port_y"
+    "port_entropy_1H"
   ],
   "categorical_features": [
     "protocol",

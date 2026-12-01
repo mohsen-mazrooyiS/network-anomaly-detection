@@ -1,32 +1,32 @@
 # Feature Analysis Report
 
 ## Feature Engineering Summary
-- **Total Features Created**: 29
+- **Total Features Created**: 33
 - **Feature Version**: 1.0.0
 - **Categorical Features**: 0 encoded
 - **Temporal Split**: Train 6,605, Val 1,416, Test 1,416
 
 ## Top 20 Features by Composite Rank
-6. **bytes**: MI=0.0016, F=3.9, rho=0.025, RF=0.2601, XGB=0.1524, MeanRank=2.6
-7. **bytes_clean**: MI=0.0016, F=3.5, rho=0.023, RF=0.2706, XGB=0.1403, MeanRank=3.6
-2. **day_of_week**: MI=0.0036, F=1.0, rho=0.013, RF=0.0542, XGB=0.1519, MeanRank=4.2
-27. **month**: MI=0.0000, F=4.0, rho=0.025, RF=0.0816, XGB=0.1271, MeanRank=7.1
-8. **is_weekend**: MI=0.0012, F=1.4, rho=0.015, RF=0.0118, XGB=0.0000, MeanRank=8.5
-25. **port_freq**: MI=0.0000, F=0.2, rho=-0.000, RF=0.0868, XGB=0.1500, MeanRank=8.7
-28. **hour**: MI=0.0000, F=1.0, rho=-0.012, RF=0.1195, XGB=0.1400, MeanRank=8.9
-3. **unique_ports_cum**: MI=0.0028, F=1.0, rho=-0.012, RF=0.0004, XGB=0.0000, MeanRank=9.3
-26. **day_of_month**: MI=0.0000, F=0.2, rho=-0.006, RF=0.1149, XGB=0.1383, MeanRank=9.3
-1. **bytes_clean_max_1H**: MI=0.0061, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=13.2
-18. **unique_dst_cum**: MI=0.0000, F=0.1, rho=-0.004, RF=0.0000, XGB=0.0000, MeanRank=13.2
-4. **bytes_clean_min_1H**: MI=0.0027, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=14.2
-5. **bytes_clean_mean_5min**: MI=0.0026, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=14.5
-9. **bytes_clean_median_24H**: MI=0.0006, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=15.8
-10. **bytes_clean_std_5min**: MI=0.0004, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=16.2
-11. **bytes_clean_median_5min**: MI=0.0003, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=16.5
-24. **bytes_clean_min_5min**: MI=0.0000, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.7
-23. **bytes_clean_max_5min**: MI=0.0000, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.7
-22. **bytes_clean_count_5min**: MI=0.0000, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.7
-21. **bytes_clean_std_1H**: MI=0.0000, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.7
+9. **bytes**: MI=0.0017, F=3.9, rho=0.025, RF=0.2698, XGB=0.1518, MeanRank=3.0
+10. **bytes_clean**: MI=0.0016, F=3.5, rho=0.023, RF=0.2556, XGB=0.1333, MeanRank=4.6
+11. **day_of_week**: MI=0.0015, F=1.0, rho=0.013, RF=0.0506, XGB=0.1428, MeanRank=6.6
+6. **port_freq**: MI=0.0024, F=0.2, rho=-0.000, RF=0.0894, XGB=0.1409, MeanRank=6.8
+19. **month**: MI=0.0003, F=4.0, rho=0.025, RF=0.0822, XGB=0.1246, MeanRank=6.8
+4. **src_ip_freq**: MI=0.0025, F=1.6, rho=-0.015, RF=0.0033, XGB=0.0355, MeanRank=7.8
+3. **is_weekend**: MI=0.0036, F=1.4, rho=0.015, RF=0.0110, XGB=0.0000, MeanRank=8.2
+31. **day_of_month**: MI=0.0000, F=0.2, rho=-0.006, RF=0.1138, XGB=0.1391, MeanRank=10.9
+32. **hour**: MI=0.0000, F=1.0, rho=-0.012, RF=0.1231, XGB=0.1320, MeanRank=10.9
+2. **unique_dst_cum**: MI=0.0042, F=1.1, rho=-0.013, RF=0.0001, XGB=0.0000, MeanRank=11.0
+7. **conn_count_cum**: MI=0.0023, F=1.2, rho=-0.013, RF=0.0003, XGB=0.0000, MeanRank=11.6
+12. **unique_ports_cum**: MI=0.0013, F=1.0, rho=-0.012, RF=0.0001, XGB=0.0000, MeanRank=13.0
+17. **dst_ip_freq**: MI=0.0004, F=0.7, rho=-0.010, RF=0.0003, XGB=0.0000, MeanRank=13.6
+1. **bytes_clean_min_5min**: MI=0.0050, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=15.3
+21. **time_since_last_conn**: MI=0.0000, F=0.9, rho=-0.013, RF=0.0002, XGB=0.0000, MeanRank=16.5
+5. **bytes_clean_count_1H**: MI=0.0025, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=16.7
+8. **bytes_clean_max_24H**: MI=0.0019, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=17.7
+13. **bytes_clean_max_1H**: MI=0.0012, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.3
+14. **bytes_clean_median_24H**: MI=0.0012, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=19.7
+15. **bytes_clean_median_5min**: MI=0.0006, F=nan, rho=nan, RF=0.0000, XGB=0.0000, MeanRank=20.0
 
 ## Multicollinearity
 - High correlation pairs (|r| > 0.9): {len(high_corr_df)}
